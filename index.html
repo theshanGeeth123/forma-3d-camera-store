@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta
+      name="description"
+      content="Explore Forma cameras and lenses in 3D. Build a custom kit, compare equipment, browse field photography and book the daylight studio."
+    />
+    <link rel="icon" type="image/svg+xml" href="/mark.svg" />
+    <title>Forma — Cameras & Studio</title>
+    <script>
+      try {
+        document.documentElement.dataset.theme =
+          localStorage.getItem('forma-theme') ||
+          (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+      } catch {}
+      if (location.pathname === '/') {
+        const l = document.createElement('link')
+        l.rel = 'preload'
+        l.as = 'image'
+        l.href = '/products/x1.webp'
+        document.head.append(l)
+      }
+    </script>
+    <style>
+      html[data-theme='dark'] {
+        background: #151617;
+        color: #f6f6f5;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

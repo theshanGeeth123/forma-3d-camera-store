@@ -1,0 +1,566 @@
+[
+  {
+    "slug": "trek",
+    "name": "Trek 3",
+    "price": 289,
+    "specs": {
+      "Weight": "1.16 kg",
+      "Payload": "8 kg",
+      "Legs": "Three-section carbon",
+      "Head": "Arca-compatible ball head",
+      "Working height": "1.1 m"
+    },
+    "desc": "Three carbon sections and a compact ball head pack down for trail work. The hook below the column takes a field bag as ballast.",
+    "dims": [
+      659,
+      1100,
+      576
+    ],
+    "hotspots": [
+      {
+        "title": "Ball head",
+        "xyz": [
+          0,
+          1063,
+          104.97
+        ],
+        "text": "One locking dial releases the ball for fast framing on uneven ground."
+      },
+      {
+        "title": "Twist locks",
+        "xyz": [
+          166,
+          556,
+          164.97
+        ],
+        "text": "Short-throw rubber collars clamp each carbon leg separately."
+      },
+      {
+        "title": "Center hook",
+        "xyz": [
+          0,
+          561,
+          94.97
+        ],
+        "text": "Hang a field bag below the column to steady a long exposure."
+      }
+    ]
+  },
+  {
+    "slug": "column",
+    "name": "Column 75",
+    "price": 749,
+    "specs": {
+      "Weight": "4.75 kg",
+      "Payload": "12 kg",
+      "Head": "75 mm fluid bowl",
+      "Legs": "Twin tube",
+      "Working height": "1.45 m"
+    },
+    "desc": "A twin-tube support for a cinema rig, with independent pan and tilt resistance and a mid-level spreader for rough ground.",
+    "dims": [
+      1026,
+      1451,
+      891
+    ],
+    "hotspots": [
+      {
+        "title": "Fluid drag",
+        "xyz": [
+          95,
+          1364,
+          129.38
+        ],
+        "text": "Independent drag settings help keep long pans at a constant speed."
+      },
+      {
+        "title": "Twin-tube legs",
+        "xyz": [
+          -154,
+          942,
+          208.38
+        ],
+        "text": "Paired tubes resist twist under a fully rigged cinema camera."
+      },
+      {
+        "title": "Mid-level spreader",
+        "xyz": [
+          0,
+          511,
+          138.38
+        ],
+        "text": "Adjustable arms keep the legs connected above rough ground."
+      }
+    ]
+  },
+  {
+    "slug": "glide",
+    "name": "Glide 3",
+    "price": 559,
+    "specs": {
+      "Weight": "1.04 kg",
+      "Payload": "3 kg",
+      "Battery": "Up to 12 hours",
+      "Axes": "Pan, roll, tilt",
+      "Control": "Focus wheel and joystick"
+    },
+    "desc": "Follow a subject from waist height to eye level with three brushless motors. An offset rear arm keeps the monitor in view.",
+    "dims": [
+      184,
+      359,
+      166
+    ],
+    "hotspots": [
+      {
+        "title": "Roll motor",
+        "xyz": [
+          -5.06,
+          321.61,
+          -79.2
+        ],
+        "text": "The offset motor keeps the rear monitor clear during a low tracking shot."
+      },
+      {
+        "title": "Focus wheel",
+        "xyz": [
+          18.94,
+          195.61,
+          14.8
+        ],
+        "text": "Drive a compatible focus motor without taking your hand off the grip."
+      },
+      {
+        "title": "Sliding plate",
+        "xyz": [
+          -5.06,
+          301.61,
+          54.8
+        ],
+        "text": "Lengthwise scales help restore balance after a lens change."
+      }
+    ]
+  },
+  {
+    "slug": "float",
+    "name": "Float Duo",
+    "price": 429,
+    "specs": {
+      "Weight": "980 g",
+      "Payload": "1.5 kg",
+      "Battery": "Up to 8 hours",
+      "Axes": "Pan, roll, tilt",
+      "Control": "Dual grip"
+    },
+    "desc": "A low-slung stabilizer for compact mirrorless kits. Independent handles make it easier to hold a steady line through longer takes.",
+    "dims": [
+      381,
+      187,
+      131
+    ],
+    "hotspots": [
+      {
+        "title": "Dual grips",
+        "xyz": [
+          170,
+          153,
+          15.43
+        ],
+        "text": "Side handles spread the load across both arms during extended takes."
+      },
+      {
+        "title": "Pan axis",
+        "xyz": [
+          0,
+          75,
+          23.43
+        ],
+        "text": "The lower brushless axis keeps lateral movement smooth at walking pace."
+      },
+      {
+        "title": "Sliding plate",
+        "xyz": [
+          4,
+          120,
+          54.43
+        ],
+        "text": "Lengthwise scales help restore balance after a lens change."
+      }
+    ]
+  },
+  {
+    "slug": "beam",
+    "name": "Beam 300C",
+    "price": 649,
+    "specs": {
+      "Power": "300 W",
+      "Color temperature": "2700–6500 K",
+      "Weight": "3.2 kg",
+      "Dimming": "0–100%",
+      "Mount": "16 mm spigot"
+    },
+    "desc": "Shape hard light with a Fresnel front and four independently hinged flags. The rear display keeps output and color temperature in reach.",
+    "dims": [
+      281,
+      406,
+      395
+    ],
+    "hotspots": [
+      {
+        "title": "Fresnel front",
+        "xyz": [
+          0,
+          222.75,
+          98.09
+        ],
+        "text": "Concentric grooves direct the light into a controlled beam."
+      },
+      {
+        "title": "Barn doors",
+        "xyz": [
+          0,
+          360.75,
+          149.09
+        ],
+        "text": "Four hinged flags cut spill off the background and shape the beam."
+      },
+      {
+        "title": "Tilt bracket",
+        "xyz": [
+          135,
+          217.75,
+          -44.91
+        ],
+        "text": "Lock the head at the required pitch on the standard lighting spigot."
+      }
+    ]
+  },
+  {
+    "slug": "halo",
+    "name": "Halo 90",
+    "price": 389,
+    "specs": {
+      "Output": "400 Ws",
+      "Diameter": "90 cm",
+      "Weight": "4.2 kg with stand",
+      "Recycle time": "0.1–1.4 s",
+      "Mount": "Bowens S"
+    },
+    "desc": "An eight-rib portrait modifier, monolight and air-cushioned stand in one kit. The recessed face controls spill and gives a round catchlight.",
+    "dims": [
+      913,
+      2053,
+      992
+    ],
+    "hotspots": [
+      {
+        "title": "Octagonal diffuser",
+        "xyz": [
+          -0.05,
+          1598.5,
+          463.72
+        ],
+        "text": "Eight tensioned ribs hold a broad diffuser for natural catchlights."
+      },
+      {
+        "title": "Strobe head",
+        "xyz": [
+          -0.05,
+          1561.5,
+          -244.28
+        ],
+        "text": "Digital power adjustments are available at the back of the head."
+      },
+      {
+        "title": "Air-cushioned stand",
+        "xyz": [
+          -0.05,
+          1107.5,
+          -44.28
+        ],
+        "text": "Two telescoping risers lower the light gradually when their clamps are open."
+      }
+    ]
+  },
+  {
+    "slug": "panel",
+    "name": "Panel 448",
+    "price": 469,
+    "specs": {
+      "Power": "120 W",
+      "LEDs": "448 RGBWW cells",
+      "Color temperature": "2500–8500 K",
+      "Power supply": "AC or dual V-mount",
+      "Weight": "2.4 kg"
+    },
+    "desc": "Use the broad array as a practical key for interviews or dial in saturated color for a background. Twin battery plates support location work.",
+    "dims": [
+      550,
+      383,
+      144
+    ],
+    "hotspots": [
+      {
+        "title": "LED matrix",
+        "xyz": [
+          0,
+          240.75,
+          58.78
+        ],
+        "text": "A 448-cell array blends warm and cool emitters with RGB color control."
+      },
+      {
+        "title": "Battery plates",
+        "xyz": [
+          126,
+          244.75,
+          -59.22
+        ],
+        "text": "Dual V-mount plates supply power on location."
+      },
+      {
+        "title": "Yoke wheels",
+        "xyz": [
+          -266,
+          241.75,
+          19.78
+        ],
+        "text": "Large ribbed wheels hold the panel at a repeatable tilt."
+      }
+    ]
+  },
+  {
+    "slug": "speed",
+    "name": "Speed S6",
+    "price": 239,
+    "specs": {
+      "Guide number": "60 m at ISO 100",
+      "Recycle time": "0.1–1.7 s",
+      "Coverage": "24–200 mm",
+      "Power": "4 AA batteries",
+      "Weight": "395 g"
+    },
+    "desc": "A folding zoom flash for receptions and events. Bounce the rectangular head off nearby walls, or use direct light with a narrow beam.",
+    "dims": [
+      72,
+      161,
+      96
+    ],
+    "hotspots": [
+      {
+        "title": "Fluted diffuser",
+        "xyz": [
+          -0.07,
+          136.4,
+          43.17
+        ],
+        "text": "A fluted lens distributes the flash across the rectangular image area."
+      },
+      {
+        "title": "Tilt release",
+        "xyz": [
+          34.92,
+          128.4,
+          -19.83
+        ],
+        "text": "Release the joint to bounce light off a wall or ceiling."
+      },
+      {
+        "title": "Shoe lock",
+        "xyz": [
+          -0.07,
+          14.4,
+          2.17
+        ],
+        "text": "A knurled collar holds the foot in place on the camera shoe."
+      }
+    ]
+  },
+  {
+    "slug": "round",
+    "name": "Round R1",
+    "price": 319,
+    "specs": {
+      "Output": "76 Ws",
+      "Recycle time": "0.1–1.5 s",
+      "Coverage": "28–105 mm",
+      "Power": "Rechargeable Li-ion",
+      "Weight": "465 g"
+    },
+    "desc": "A circular head with a magnetic modifier rim gives portraits a smooth gradient at the edge of the beam. TTL and manual output are both available.",
+    "dims": [
+      76,
+      186,
+      95
+    ],
+    "hotspots": [
+      {
+        "title": "Magnetic rim",
+        "xyz": [
+          0,
+          147.4,
+          43.6
+        ],
+        "text": "The front ring accepts snap-on grids, gels and bounce modifiers."
+      },
+      {
+        "title": "Tilt release",
+        "xyz": [
+          35,
+          139.4,
+          -19.4
+        ],
+        "text": "Release the joint to bounce light off a wall or ceiling."
+      },
+      {
+        "title": "Shoe lock",
+        "xyz": [
+          0,
+          14.4,
+          2.6
+        ],
+        "text": "A knurled collar holds the foot in place on the camera shoe."
+      }
+    ]
+  },
+  {
+    "slug": "grip",
+    "name": "Vertical Grip",
+    "price": 199,
+    "specs": {
+      "Capacity": "Two battery slots",
+      "Weight": "285 g",
+      "Controls": "Two-stage shutter and AF",
+      "Socket": "1/4-20 UNC",
+      "Chassis": "Magnesium alloy"
+    },
+    "desc": "A second shutter and rear dial move the main controls under your fingers for vertical shooting. The removable tray holds two batteries.",
+    "dims": [
+      155,
+      101,
+      84
+    ],
+    "hotspots": [
+      {
+        "title": "Power connector",
+        "xyz": [
+          -45.28,
+          100.35,
+          -2
+        ],
+        "text": "Gold contacts deliver power from two cells through the camera battery bay."
+      },
+      {
+        "title": "Shutter release",
+        "xyz": [
+          72.72,
+          25.35,
+          36
+        ],
+        "text": "A second two-stage shutter button falls under your index finger in portrait orientation."
+      },
+      {
+        "title": "Battery door",
+        "xyz": [
+          -76.28,
+          23.35,
+          -3
+        ],
+        "text": "Twist the recessed latch to slide out the cell tray."
+      }
+    ]
+  },
+  {
+    "slug": "pack",
+    "name": "Transit 42",
+    "price": 169,
+    "specs": {
+      "Interior": "390 × 255 × 155 mm",
+      "Weight": "2.65 kg",
+      "Closure": "Twin locking catches",
+      "Shell": "Molded resin",
+      "Seal": "Continuous gasket"
+    },
+    "desc": "A ribbed hard shell surrounds a padded camera kit. Dual catches compress the lid seal while the front valve equalizes pressure during flights.",
+    "dims": [
+      438,
+      197,
+      377
+    ],
+    "hotspots": [
+      {
+        "title": "Pressure valve",
+        "xyz": [
+          0,
+          146.5,
+          143.75
+        ],
+        "text": "A vent equalizes cabin pressure without opening the lid."
+      },
+      {
+        "title": "Lockable catch",
+        "xyz": [
+          118,
+          124.5,
+          150.75
+        ],
+        "text": "Double-action catches compress the seal. Adjacent reinforced eyes accept padlocks."
+      },
+      {
+        "title": "Shock ribs",
+        "xyz": [
+          185,
+          193.5,
+          -64.25
+        ],
+        "text": "Raised ribs protect broad surfaces when the case is stacked."
+      }
+    ]
+  },
+  {
+    "slug": "mic",
+    "name": "Vector Mini",
+    "price": 159,
+    "specs": {
+      "Pattern": "Supercardioid",
+      "Response": "40 Hz–20 kHz",
+      "Weight": "142 g",
+      "Connection": "3.5 mm TRS",
+      "Mount": "Isolated shoe"
+    },
+    "desc": "A narrow interference tube keeps dialogue in focus. Twin elastomer supports reduce handling noise when the camera moves.",
+    "dims": [
+      62,
+      90,
+      260
+    ],
+    "hotspots": [
+      {
+        "title": "Interference tube",
+        "xyz": [
+          0,
+          74,
+          85.58
+        ],
+        "text": "Slots along the barrel help reject off-axis sound."
+      },
+      {
+        "title": "Shock suspension",
+        "xyz": [
+          29,
+          60,
+          43.58
+        ],
+        "text": "Two elastomer rings isolate handling and focus motor vibrations."
+      },
+      {
+        "title": "Shoe mount",
+        "xyz": [
+          0,
+          10,
+          19.58
+        ],
+        "text": "A locking collar grips the camera shoe. The base also accepts a threaded stand."
+      }
+    ]
+  }
+]

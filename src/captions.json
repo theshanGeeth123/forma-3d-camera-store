@@ -1,0 +1,80 @@
+{
+  "landscape": {
+    "title": "First Light",
+    "description": "The morning sun catches the rock faces of the Dolomites above a bank of low cloud.",
+    "credit": "Alex Mesmer",
+    "source": "https://unsplash.com/photos/a-group-of-mountain-peaks-surrounded-by-clouds-jkRZi6QQHbE"
+  },
+  "landscape2": {
+    "title": "Mineral Lines",
+    "description": "An aerial view of ochre sediment and blue water at Ljótipollur in Iceland.",
+    "credit": "Karsten Winegeart",
+    "source": "https://unsplash.com/photos/a-large-body-of-water-surrounded-by-land-78bm6j3Vc5A"
+  },
+  "portrait": {
+    "title": "Afterglow",
+    "description": "A narrow strip of warm light falls across a model against burnt orange.",
+    "credit": "Jay Soundo",
+    "source": "https://unsplash.com/photos/glamorous-woman-poses-elegantly-with-makeup-xU6ZIfqmfo8"
+  },
+  "portrait2": {
+    "title": "Half Light",
+    "description": "A black-and-white portrait brings a man’s eyes and skin texture into focus.",
+    "credit": "Jabo Elysée",
+    "source": "https://unsplash.com/photos/grayscale-photo-of-mans-face-Ld568_FALPI"
+  },
+  "wildlife": {
+    "title": "Into the Snow",
+    "description": "A red fox looks into the lens as snow drifts across its whiskers.",
+    "credit": "Jeremy Hynes",
+    "source": "https://unsplash.com/photos/a-close-up-of-a-fox-in-the-snow-gfqkrJb7Vro"
+  },
+  "wildlife2": {
+    "title": "The Perch",
+    "description": "A kingfisher rests on the tip of a branch against a soft green background.",
+    "credit": "Vincent van Zalinge",
+    "source": "https://unsplash.com/photos/selective-focus-photography-of-blue-kingfisher-vUNQaTtZeOo"
+  },
+  "street": {
+    "title": "Long Shadow",
+    "description": "A passing pedestrian casts a long diagonal shadow across the pavement.",
+    "credit": "Vitaly Mazur",
+    "source": "https://unsplash.com/photos/a-shadow-of-a-person-walking-down-a-sidewalk-_mkQd0LxnpM"
+  },
+  "street2": {
+    "title": "In Transit",
+    "description": "An illuminated panel in Sapporo frames the silhouette of a person looking at a phone.",
+    "credit": "Alexander London",
+    "source": "https://unsplash.com/photos/a-person-standing-in-front-of-a-building-at-night-8IBLwjPrrlw"
+  },
+  "night": {
+    "title": "The Quiet Hours",
+    "description": "A band of stars cuts across the night sky above the trees and a single lit house.",
+    "credit": "Zetong Li",
+    "source": "https://unsplash.com/photos/milky-way-b7fo8x712Do"
+  },
+  "night2": {
+    "title": "Last Exit",
+    "description": "Headlights trace a gold curve through a city at blue hour.",
+    "credit": "Nguyen Phan Nam Anh",
+    "source": "https://unsplash.com/photos/a-city-at-night-with-a-lot-of-traffic-7ZQXe8mqmaE"
+  },
+  "studio": {
+    "title": "The Studio",
+    "description": "Two softboxes and overhead lights frame a white studio backdrop.",
+    "credit": "Alexander Dummer",
+    "source": "https://unsplash.com/photos/camera-studio-set-up-aS4Duj2j7r4"
+  },
+  "session": {
+    "title": "On Set",
+    "description": "A fashion photographer works from a low angle as a model steps across the set.",
+    "credit": "Vitaly Gariev",
+    "source": "https://unsplash.com/photos/photographer-shooting-model-in-a-studio-setting-udW8GavQH0E"
+  },
+  "still": {
+    "title": "Amber Study",
+    "description": "A translucent amber bottle stands on a stone pedestal in a pattern of slanting shadows.",
+    "credit": "Kadarius Seegars",
+    "source": "https://unsplash.com/photos/clear-glass-bottle-on-brown-wooden-table-CjP0nkn6O88"
+  }
+}
